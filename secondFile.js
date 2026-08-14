@@ -6,5 +6,5 @@ if (username==="admin" && password==="123456"){
 }
 
 else {
-    console.log("Incorrect Password");
+    console.log("Invalid username or Password");
 }

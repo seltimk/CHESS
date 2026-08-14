@@ -1,5 +1,5 @@
-let score=0;
-let attendace=75;
+let score=50;
+let attendace=750;
 
 if (score>=50 && attendace>=75){
     console.log("You PASS");
